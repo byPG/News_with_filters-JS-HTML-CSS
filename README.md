@@ -1,6 +1,6 @@
 # News with Filters
 
-A responsive press release listing built with vanilla JavaScript, HTML and CSS. The project was originally developed as a recruitment task and demonstrates client-side filtering, state management and dynamic DOM rendering without a frontend framework.
+A responsive press release listing built with vanilla JavaScript, HTML and CSS. This non-commercial portfolio project demonstrates client-side filtering, state management and dynamic DOM rendering without a frontend framework.
 
 ## Features
 
