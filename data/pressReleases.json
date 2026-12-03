@@ -4,7 +4,7 @@
     "title": "New compliance priorities for the coming year",
     "excerpt": "The report outlines key compliance priorities for the year ahead, including governance updates, reporting expectations, and oversight measures across core operations.",
     "publishedAt": "2026-03-10T09:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Report",
     "imageUrl": "",
     "url": ""
@@ -14,7 +14,7 @@
     "title": "Company expands its regional partnership network",
     "excerpt": "The company announced an expanded regional partnership program designed to improve service delivery, strengthen client support, and accelerate market development.",
     "publishedAt": "2026-02-18T14:15:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -24,7 +24,7 @@
     "title": "Quarterly results reflect steady operating growth",
     "excerpt": "The financial update highlights stable revenue growth, disciplined cost management, and continued investment in technology, infrastructure, and client services.",
     "publishedAt": "2025-12-01T08:00:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "/source/office.jpg",
     "url": "#"
@@ -34,7 +34,7 @@
     "title": "New office initiative supports hybrid teams",
     "excerpt": "The initiative introduces updated workplace policies, redesigned collaboration areas, and practical tools intended to improve flexibility, productivity, and employee experience.",
     "publishedAt": "2025-11-21T11:45:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"
@@ -44,7 +44,7 @@
     "title": "Board review covers risk and control updates",
     "excerpt": "The latest report summarizes progress in risk oversight, internal controls, and policy execution, with additional focus on accountability and operational resilience.",
     "publishedAt": "2025-10-05T16:20:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Report",
     "imageUrl": "/source/office-work.jpg",
     "url": "#"
@@ -54,7 +54,7 @@
     "title": "Investor presentation highlights strategic roadmap",
     "excerpt": "The presentation provides an overview of strategic goals, growth drivers, and execution milestones, with examples drawn from recent performance and market activity.",
     "publishedAt": "2026-08-13T10:10:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Presentation",
     "imageUrl": "",
     "url": "#"
@@ -64,7 +64,7 @@
     "title": "Half-year figures show stronger cash position",
     "excerpt": "The financial report points to improved cash generation, balanced spending, and encouraging momentum across major business lines during the first half.",
     "publishedAt": "2025-06-30T12:00:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "/source/office-work.jpg",
     "url": "#"
@@ -74,7 +74,7 @@
     "title": "Leadership team shares product launch plans",
     "excerpt": "Management outlined launch plans for upcoming offerings, with emphasis on customer adoption, operational readiness, and measured expansion into priority segments.",
     "publishedAt": "2025-05-17T09:05:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -84,7 +84,7 @@
     "title": "Annual review details policy implementation progress",
     "excerpt": "The review summarizes policy implementation across departments, covering reporting standards, supervisory actions, and process improvements introduced during the year.",
     "publishedAt": "2024-12-11T13:40:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Report",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"
@@ -94,7 +94,7 @@
     "title": "Operational update presented to external stakeholders",
     "excerpt": "The presentation summarizes recent business developments, execution priorities, and selected performance indicators relevant to partners, investors, and industry observers.",
     "publishedAt": "2025-10-03T15:25:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Presentation",
     "imageUrl": "",
     "url": "#"
@@ -104,7 +104,7 @@
     "title": "Revenue trends remain stable across key segments",
     "excerpt": "The financial report reviews segment revenue, margin development, and capital allocation, while noting broader market conditions and evolving customer demand.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"
@@ -114,7 +114,7 @@
     "title": "Company announces updates to public communications",
     "excerpt": "The company introduced a refreshed communications approach intended to improve transparency, clarify messaging, and provide more timely updates to stakeholders.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -124,7 +124,7 @@
     "title": "Management presentation outlines next phase priorities",
     "excerpt": "The presentation explains business priorities for the next phase, including delivery milestones, capability building, and focus areas for long-term growth.",
     "publishedAt": "2024-10-03T15:25:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Presentation",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"
@@ -134,7 +134,7 @@
     "title": "Performance summary points to resilient demand",
     "excerpt": "The financial report highlights resilient demand, consistent execution, and a measured approach to investment despite mixed conditions across external markets.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -144,7 +144,7 @@
     "title": "Press statement confirms service enhancement plan",
     "excerpt": "The press statement confirms a phased enhancement plan focused on service quality, internal coordination, and stronger support for existing clients.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -154,7 +154,7 @@
     "title": "Corporate presentation reviews market positioning",
     "excerpt": "The presentation reviews market positioning, competitive context, and upcoming initiatives intended to reinforce brand strength and customer confidence.",
     "publishedAt": "2024-10-03T15:25:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Presentation",
     "imageUrl": "",
     "url": "#"
@@ -164,7 +164,7 @@
     "title": "Financial update notes gains in operating efficiency",
     "excerpt": "The financial report notes gains in operating efficiency, lower overhead pressure, and continued attention to liquidity, planning, and execution discipline.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -174,7 +174,7 @@
     "title": "Business release introduces customer support changes",
     "excerpt": "The release introduces customer support changes designed to reduce response times, simplify service access, and improve communication throughout key journeys.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -184,7 +184,7 @@
     "title": "Strategy deck presents execution milestones ahead",
     "excerpt": "The presentation sets out execution milestones for the months ahead, with specific attention to delivery quality, governance, and coordinated team activity.",
     "publishedAt": "2024-10-03T15:25:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Presentation",
     "imageUrl": "",
     "url": "#"
@@ -194,7 +194,7 @@
     "title": "Latest financial filing covers margin development",
     "excerpt": "The filing covers margin development, expense trends, and the broader financial position, while also addressing assumptions used in forward planning.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -204,7 +204,7 @@
     "title": "Official notice describes reporting framework changes",
     "excerpt": "The notice describes changes to the reporting framework, including documentation standards, submission timing, and internal review responsibilities.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -214,7 +214,7 @@
     "title": "Financial overview highlights disciplined execution",
     "excerpt": "The financial overview highlights disciplined execution, balanced resource allocation, and continued focus on areas with the strongest long-term potential.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -224,7 +224,7 @@
     "title": "Regulatory statement confirms process improvements",
     "excerpt": "The statement confirms a series of process improvements aimed at strengthening oversight, reducing delays, and improving reporting consistency across teams.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -234,7 +234,7 @@
     "title": "Presentation materials cover governance priorities",
     "excerpt": "The presentation materials cover governance priorities, leadership accountability, and implementation goals connected to current transformation workstreams.",
     "publishedAt": "2024-10-03T15:25:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Presentation",
     "imageUrl": "",
     "url": "#"
@@ -244,7 +244,7 @@
     "title": "Quarterly financial report underscores stability",
     "excerpt": "The quarterly financial report underscores operating stability, prudent forecasting, and a steady approach to investment under changing market conditions.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -254,7 +254,7 @@
     "title": "Public update announces expanded policy rollout",
     "excerpt": "The public update announces an expanded rollout of policy changes, supported by training measures, communication guidance, and revised internal procedures.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -264,7 +264,7 @@
     "title": "Interim results reflect consistent core performance",
     "excerpt": "The interim results reflect consistent core performance, effective cost controls, and continued progress against key financial and operational objectives.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -274,7 +274,7 @@
     "title": "Corporate release details oversight enhancements",
     "excerpt": "The corporate release details oversight enhancements, updated reporting lines, and governance measures intended to support clearer decision-making.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -284,7 +284,7 @@
     "title": "Financial summary reports stable business momentum",
     "excerpt": "The financial summary reports stable business momentum, measured investment activity, and a continued focus on earnings quality and process discipline.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "",
     "url": "#"
@@ -294,7 +294,7 @@
     "title": "Presentation release shares updated growth outlook",
     "excerpt": "The presentation release shares an updated growth outlook, supported by current demand indicators, delivery plans, and near-term commercial priorities.",
     "publishedAt": "2024-05-22T17:30:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -304,7 +304,7 @@
     "title": "Formal announcement addresses reporting obligations",
     "excerpt": "The formal announcement addresses reporting obligations, disclosure timing, and supporting controls required under the latest internal review cycle.",
     "publishedAt": "2026-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Press release",
     "imageUrl": "/source/office-work.jpg",
     "url": "#"
@@ -314,7 +314,7 @@
     "title": "Financial performance presentation released publicly",
     "excerpt": "The financial performance presentation reviews revenue drivers, recent efficiency gains, and management priorities for the remainder of the year.",
     "publishedAt": "2024-07-19T08:50:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Financial report",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"
@@ -324,7 +324,7 @@
     "title": "New presentation supports stakeholder briefings",
     "excerpt": "The presentation was prepared to support stakeholder briefings, summarizing key developments, strategic direction, and selected performance updates.",
     "publishedAt": "2026-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Press release",
     "imageUrl": "",
     "url": "#"
@@ -334,7 +334,7 @@
     "title": "Recent report highlights strong balance sheet trends",
     "excerpt": "The recent report highlights strong balance sheet trends, careful expense management, and encouraging progress in several high-priority business areas.",
     "publishedAt": "2026-07-19T08:50:00",
-    "category": "non_regulatory",
+    "category": "company_updates",
     "type": "Financial report",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"
@@ -344,7 +344,7 @@
     "title": "Detailed filing reviews year-to-date performance",
     "excerpt": "The detailed filing reviews year-to-date performance, capital position, and execution against targets, with commentary on current operating conditions.",
     "publishedAt": "2026-05-22T17:30:00",
-    "category": "regulatory",
+    "category": "official_disclosures",
     "type": "Financial report",
     "imageUrl": "/source/office-2.jpg",
     "url": "#"

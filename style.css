@@ -7,9 +7,18 @@
 }
 
 :root {
-  --background: rgb(245, 248, 255);
-  --colorBlue: #2554f0;
-  --blackPrimary: #070C1E;
+  --background: #f1f5f9;
+  --surface: #ffffff;
+
+  --color-primary: #1e293b;
+  --color-secondary: #475569;
+  --color-accent: #047857;
+  --color-accent-light: #d1fae5;
+
+  --color-border: #cbd5e1;
+  --color-border-light: #e2e8f0;
+
+  --font-primary: "Inter", sans-serif;
 }
 
 html {
@@ -20,10 +29,15 @@ html {
 
 body {
   background: var(--background);
-  font-family: "Manrope", sans-serif;
-  color: var(--blackPrimary);
+  font-family: var(--font-primary);
+  color: var(--color-primary);
   display: flex;
   justify-content: center;
+}
+
+button,
+select {
+  font-family: inherit;
 }
 
 .wrapper {
@@ -35,13 +49,16 @@ body {
 h1 {
   width: 100%;
   font-size: 3.6rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
   margin-bottom: 4rem;
 }
 
 h2 {
   font-size: 2rem;
   font-weight: 600;
-  line-height: 2.2rem;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
 }
 
 .filters {
@@ -49,22 +66,34 @@ h2 {
   grid-template-columns: repeat(2, 1fr);
 }
 
-.chip_controls {
+.chips_controls {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .chips_controls .chip {
   padding: 1rem 1.5rem;
   margin: 0 1rem 1rem 0;
   border-radius: 2rem;
-  color: var(--colorBlue);
-  background-color: transparent;
-  border: 1px solid var(--colorBlue);
+  color: var(--color-accent);
+  background-color: var(--surface);
+  border: 1px solid var(--color-accent);
   font-weight: 600;
-  transition: background-color 0.3s ease;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 .chips_controls .chip:hover {
+  background-color: var(--color-accent-light);
+}
+
+.chips_controls .chip.active {
+  background-color: var(--color-accent);
+  color: var(--surface);
+}
+s .chips_controls .chip:hover {
   background-color: #e3eafe;
 }
 
@@ -83,13 +112,12 @@ h2 {
   max-height: 4rem;
   min-height: 3rem;
   padding: 0 3.6rem 0 1.2rem;
-  border: 1px solid #d9deea;
+  border: 1px solid var(--color-border);
   border-radius: 0.8rem;
-  background: #EFF3FF;
-  color: var(--blackPrimary);
+  background: var(--surface);
+  color: var(--color-primary);
   font-size: 1.3rem;
   font-family: inherit;
-  outline: none;
   cursor: pointer;
   appearance: none;
   -webkit-appearance: none;
@@ -101,8 +129,14 @@ h2 {
 }
 
 .filter_selects select:focus {
-  border-color: #b8c2d9;
-  background-color: #fff;
+  border-color: var(--color-accent);
+}
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
 .articles {
@@ -112,14 +146,22 @@ h2 {
 }
 
 .article_card {
-  background-color: #ffff;
-  border-radius: 1rem;
-  padding: 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: 1.2rem;
+  padding: 2rem;
   margin-bottom: 1.6rem;
   break-inside: avoid;
   width: 100%;
   display: grid;
   gap: 1.5rem;
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.04);
+}
+
+.excerpt_text {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: var(--color-secondary);
 }
 
 .img_article {
@@ -132,7 +174,8 @@ h2 {
 
 .article_date {
   display: block;
-  color: var(--colorBlue);
+  color: var(--color-accent);
+  font-size: 1.2rem;
   font-weight: 500;
 }
 
@@ -140,12 +183,17 @@ h2 {
   align-self: flex-start;
   margin: 0.8rem 0;
   text-decoration: none;
-  color: #000;
-  font-weight: bold;
+  color: var(--color-accent);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.read_more_btn:hover {
+  text-decoration: underline;
 }
 
 .read_more_btn i {
-  color: var(--colorBlue);
+  color: inherit;
   font-weight: bold;
   margin-left: 0.5rem;
 }
@@ -177,11 +225,19 @@ h2 {
   bottom: 1.5rem;
   transform: translateX(-50%);
   z-index: 2;
-  background: var(--blackPrimary);
-  color: #fff;
+  background: var(--color-primary);
+  color: var(--surface);
   padding: 1rem 2rem;
-  border-radius: 20px;
+  border-radius: 2rem;
+  border: none;
+  font-weight: 600;
   width: 14rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.load_more:hover {
+  background-color: var(--color-accent);
 }
 
 .hidden {
@@ -192,7 +248,7 @@ h2 {
   text-align: center;
   font-size: 1.6rem;
   margin-top: 2rem;
-  color: rgb(128, 128, 128);
+  color: var(--color-secondary);
 }
 
 /*Media queries*/
