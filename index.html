@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -10,8 +10,8 @@
         href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./source/font-awesome-4.7.0/css/font-awesome.min.css">
-    <title>News Task</title>
-    <meta name="description" content="Recruitment task">
+   <title>News with Filters | byPG</title>
+    <meta name="description" content="A responsive press release listing with dynamic filtering, built with vanilla JavaScript.">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -29,10 +29,10 @@
             </div>
 
             <div class="filter_selects">
-                <select id="filter_by_type">
+                <select id="filter_by_type" aria-label="Filter by type">
                     <option value="all">Filter by type</option>
                 </select>
-                <select id="filter_by_year">
+                <select id="filter_by_year" aria-label="Filter by year">
                     <option value="all">Filter by year</option>
                 </select>
             </div>
