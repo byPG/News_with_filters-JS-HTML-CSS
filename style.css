@@ -93,12 +93,13 @@ h2 {
   background-color: var(--color-accent);
   color: var(--surface);
 }
-s .chips_controls .chip:hover {
-  background-color: #e3eafe;
+
+.chips_controls .chip:hover {
+  background-color: var(--color-accent-light);
 }
 
 .chips_controls .chip.active {
-  background-color: #e3eafe;
+  background-color: var(--color-accent);
 }
 
 .filter_selects {
