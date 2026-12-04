@@ -84,6 +84,8 @@ function articleSingularCard (article) {
         readMoreBtn.textContent = 'Read more ';
         readMoreBtn.href = article.url || '#';
         readMoreBtn.classList.add('read_more_btn');
+        readMoreBtn.target = '_blank';
+        readMoreBtn.rel = 'noopener';
 
         const icon = document.createElement('i');
         icon.className = "fa fa-angle-right";
