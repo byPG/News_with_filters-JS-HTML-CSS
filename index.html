@@ -8,29 +8,32 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./source/font-awesome-4.7.0/css/font-awesome.min.css">
-   <title>News with Filters | byPG</title>
-    <meta name="description" content="A responsive press release listing with dynamic filtering, built with vanilla JavaScript.">
-
+    <title>Wildlife Explorer | byPG</title>
+    <meta name="description" content="Discover fascinating facts about animals from around the world. Explore wildlife by habitat, animal group and publication year.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <main class="wrapper">
-        <h1>News</h1>
+        <h1>Wildlife Explorer</h1>
         <div class="filters">
 
             <div class="chips_controls" id="chips_controls">
                 <button class="chip active" data-category="all">
-                    All releases
+                    All animals
                 </button>
-                <button class="chip" data-category="official_disclosures">Official disclosures</button>
-                <button class="chip" data-category="company_updates">Company updates</button>
+                <button class="chip" data-category="land_air">
+                    Land &amp; Air
+                </button>
+                <button class="chip" data-category="aquatic_life">
+                    Aquatic Life
+                </button>
             </div>
 
             <div class="filter_selects">
-                <select id="filter_by_type" aria-label="Filter by type">
-                    <option value="all">Filter by type</option>
+                <select id="filter_by_type" aria-label="Filter by animal group">
+                    <option value="all">Filter by animal group</option>
                 </select>
                 <select id="filter_by_year" aria-label="Filter by year">
                     <option value="all">Filter by year</option>
