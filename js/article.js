@@ -1,11 +1,11 @@
+
 'use strict';
 
 const params = new URLSearchParams(window.location.search);
 const articleId = Number(params.get('id'));
 
-console.log(articleId);
 
-
+// Fetch article data
 async function fetchArticle() {
     try {
         const response = await fetch('./data/pressReleases.json');
@@ -20,10 +20,7 @@ async function fetchArticle() {
 
         const selectedContent = articleContent[articleId];
 
-        console.log(selectedArticle);
-        console.log(selectedContent);
-
-        renderArticle(selectedArticle);
+        renderArticle(selectedArticle, selectedContent);
 
     } catch (error) {
         console.error('Error fetching article:', error);
@@ -31,12 +28,24 @@ async function fetchArticle() {
 }
 
 
-function renderArticle(article) {
+// Render article
+function renderArticle(article, articleContent) {
     document.getElementById('article_title').textContent = article.title;
     document.getElementById('article_excerpt').textContent = article.excerpt;
     document.getElementById('article_type').textContent = article.type;
     document.getElementById('article_image').src = article.imageUrl;
+
+    const contentBox = document.getElementById('article_content');
+
+    articleContent.content.forEach(paragraph => {
+        const p = document.createElement('p');
+        p.textContent = paragraph;
+        contentBox.appendChild(p);
+    });
+
+    document.getElementById('article_source').href = articleContent.sourceUrl;
 }
 
 
+// Initialize article
 fetchArticle();

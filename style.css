@@ -300,3 +300,142 @@ a:focus-visible {
     margin-top: 2rem;
   }
 }
+
+/* Article page */
+
+.article_wrapper {
+  width: 90%;
+  max-width: 90rem;
+  padding: 4rem 0;
+  margin: 0 auto;
+}
+
+.back_btn {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: var(--color-accent);
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back_btn:hover {
+  text-decoration: underline;
+}
+
+.article_details {
+  background-color: var(--surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: 1.2rem;
+  padding: 4rem;
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.04);
+}
+
+.article_meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+#article_type {
+  background-color: var(--color-accent-light);
+  color: var(--color-accent);
+  padding: 0.8rem 1.4rem;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+#article_date {
+  color: var(--color-secondary);
+  font-size: 1.3rem;
+}
+
+#article_title {
+  font-size: 3.6rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+#article_excerpt {
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--color-secondary);
+  margin-bottom: 2.5rem;
+}
+
+#article_image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+  margin-bottom: 3rem;
+}
+
+#article_content {
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: var(--color-primary);
+}
+
+#article_content p {
+  margin-bottom: 1.8rem;
+}
+
+#article_source {
+  display: block;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border-light);
+  color: var(--color-accent);
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+#article_source:hover {
+  text-decoration: underline;
+}
+
+/* Article page - tablet */
+
+@media (max-width: 768px) {
+  .article_details {
+    padding: 3rem;
+  }
+
+  #article_title {
+    font-size: 3rem;
+  }
+}
+
+/* Article page - mobile */
+
+@media (max-width: 425px) {
+  .article_wrapper {
+    padding: 2rem 0;
+  }
+
+  .article_details {
+    padding: 2rem;
+  }
+
+  #article_title {
+    font-size: 2.4rem;
+  }
+
+  #article_excerpt {
+    font-size: 1.6rem;
+  }
+
+  #article_content {
+    font-size: 1.4rem;
+  }
+
+  #article_image {
+    margin-bottom: 2rem;
+  }
+}
